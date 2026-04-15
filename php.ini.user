@@ -1,0 +1,18 @@
+; PHP Upload Configuration for CampusDine APK Uploads
+; Copy these settings to your main php.ini file (usually inxampp/php/php.ini)
+; After updating php.ini, restart Apache server
+
+; Maximum allowed size for uploaded files
+upload_max_filesize = 100M
+
+; Maximum size of POST data that PHP will accept
+post_max_size = 100M
+
+; Maximum execution time in seconds
+max_execution_time = 300
+
+; Maximum time in seconds a script is allowed to parse input data
+max_input_time = 300
+
+; Maximum amount of memory a script may consume
+memory_limit = 512M
